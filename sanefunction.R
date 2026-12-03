@@ -5,7 +5,7 @@
 #   1) reads the corresponding .wav segment (Start–End seconds),
 #   2) optionally downsamples it,
 #   3) band-pass filters it to `freq.range`,
-#   4) computes an energy/amplitude summary with seewave::M(),
+#   4) computes an energy-amplitude summary with seewave::M(),
 # then sums these values to produce SANE.
 #
 # Arguments:
